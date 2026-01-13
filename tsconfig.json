@@ -1,0 +1,15 @@
+{
+    "exclude": ["./tests"],
+    "compilerOptions": {
+        "target": "ESNext",
+        "strict": true,
+        "module": "CommonJS",
+        "moduleResolution": "node",
+        "forceConsistentCasingInFileNames": true,
+        "esModuleInterop": true,
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "noEmitOnError": true
+    }
+}
+
